@@ -1,0 +1,2 @@
+# uzeyircanmutl
+Algorıtma odev
